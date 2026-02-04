@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    width: 200px;          /* Content width */
+    padding: 20px;         /* Space inside the box */
+    border: 5px solid blue;/* Border around padding */
+    margin: 30px;          /* Space outside the box */
+    background-color: lightblue;
+    text-align: center;
+}
